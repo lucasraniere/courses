@@ -3,3 +3,4 @@
 darknet/
 *.mp4
 .env
+.DS_Store
